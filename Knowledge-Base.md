@@ -10,13 +10,13 @@ Each **symptom** is linked to a **possible cause** with a confidence level (prob
 ![image](https://github.com/user-attachments/assets/e8928087-bbbd-49a3-b1a3-a68300eb93a8)
 
 ### **Example Prolog Facts:**
-```prolog
+
 symptom(overheating, coolant_leak, 0.8).
 symptom(no_ac_cooling, low_refrigerant, 0.8).
 symptom(engine_wont_start, dead_battery, 0.9).
 symptom(blue_smoke, burning_oil, 0.9).
 symptom(squealing_brakes, worn_brake_pads, 0.95).
-```prolog
+
 
 ### **How the Knowledge Base Work**
 The expert system checks symptoms and finds the most likely causes.
