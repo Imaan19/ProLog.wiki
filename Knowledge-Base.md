@@ -16,9 +16,13 @@ symptom(no_ac_cooling, low_refrigerant, 0.8).
 symptom(engine_wont_start, dead_battery, 0.9).
 symptom(blue_smoke, burning_oil, 0.9).
 symptom(squealing_brakes, worn_brake_pads, 0.95).
+```prolog
 
 ### **How the Knowledge Base Work**
 The expert system checks symptoms and finds the most likely causes.
+
+
+
 ![image](https://github.com/user-attachments/assets/68a98e19-303c-482c-a42f-0a078da01b80)
 
 
