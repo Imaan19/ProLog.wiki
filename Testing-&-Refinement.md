@@ -21,7 +21,12 @@ The table below shows sample test cases and expected results:
 | 3      | `unknown_symptom` | "Unknown symptom detected" |  Pass |
 | 4      | `low_fuel_efficiency` | "Replace fuel filter" |  Pass |
 
-📸 **Screenshot to Include:**  
-✅ **Take a screenshot of your actual test cases inside Prolog.**  
+![image](https://github.com/user-attachments/assets/8beccc1c-7556-4bf4-9703-75dc5585d11c)
+![image](https://github.com/user-attachments/assets/c291c179-5195-44aa-b894-d4588652c2de)
+![image](https://github.com/user-attachments/assets/761639b6-024a-4214-a221-db5b768f83aa)
+![image](https://github.com/user-attachments/assets/99a349ee-b29c-42d0-b4d4-12367672c1ad)
+![image](https://github.com/user-attachments/assets/a7204e27-7d48-41d8-a63b-612da6ad3dd5)
+
+
 
 ---
